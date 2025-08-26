@@ -2,6 +2,9 @@
 
 This repository contains a PyTorch implementation for the solution proposed in Question 1. It includes scripts for training, fine-tuning, evaluation, and visualization of the results.
 
+## Notebook and Model
+https://drive.google.com/drive/folders/13msim2-rQeZlog1Ssb9HQ1I95Hh96_SH?usp=drive_link
+
 ## Repository Structure
 
 - `train_base.py` - Script to train the base model.
@@ -36,3 +39,4 @@ Evaluate on base classes:
 
 ## Techinical Report
 For detailed information about the model design, training strategy, performance metrics, and result visualization, please refer to the report.pdf included in this repository.
+
